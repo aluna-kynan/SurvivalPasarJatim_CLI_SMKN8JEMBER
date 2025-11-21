@@ -56,8 +56,7 @@ def start_shopping():
         if random.random() < 0.3:
             print(f"{pedagang}: {random.choice(data['reaksi'])}")
 
-        # mood final
-        # MOOD FINAL FIX — versimu yang paling akurat
+        # MOOD FINAL
         if mood >= 2:
             mood_key = "seneng"
         elif mood == 1:
@@ -71,18 +70,12 @@ def start_shopping():
 
         print(f"\n{pedagang}: {data['mood_akhir'][mood_key]}\n")
 
-        # ===============================
-        # SISTEM TEBAK MOOD (kayak versi 1)
-        # ===============================
         tebak = input("Menurutmu mood baku sektas opo? (ngamuk/kesel/seneng/mangkel): ").lower()
         if tebak == mood_key:
             print("🎉 Bener rek! Awakmu peka men wong e!")
         else:
             print(f"❌ Salah rek… mood asline: {mood_key}")
 
-        # ===============================
-        # STATUS TOKO MU / MAHAL / NIPU
-        # ===============================
         print(evaluasi_toko(mood_key))
 
         # Hitung harga akhir

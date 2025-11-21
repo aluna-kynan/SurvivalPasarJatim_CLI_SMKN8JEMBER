@@ -13,7 +13,7 @@ def main_menu():
         try:
             pilihan = input("Milih menu sek cak: ")
         except KeyboardInterrupt:
-            # CTRL+C pas lagi milih menu
+            
             print("\n\n❌ Programe wes mandek rek (CTRL + C).")
             print("Suwun yo wes dolanan rek 😆")
             return
@@ -22,7 +22,7 @@ def main_menu():
             try:
                 start_shopping()
             except KeyboardInterrupt:
-                # CTRL+C pas lagi belanja
+               
                 print("\n\n❌ Programe wes mandek rek (CTRL + C).")
                 print("Suwun yo wes dolanan rek 😆")
                 return
@@ -36,9 +36,3 @@ def main_menu():
 
 if __name__ == "__main__":
     main_menu()
-    # try:
-    #     main_menu()
-    # except KeyboardInterrupt:
-    #     # Backup handler kalau ada error tak terduga
-    #     print("\n\n❌ Programe wes mandek rek (CTRL + C).")
-    #     print("Suwun yo wes dolanan rek 😆")
